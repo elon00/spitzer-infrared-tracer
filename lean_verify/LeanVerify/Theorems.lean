@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms spitzer_infrared_tracer_reentrancy_blocked
+#print axioms spitzer_infrared_tracer_underpaid_rejected
+#print axioms spitzer_infrared_tracer_zero_owner_rejected
+#print axioms spitzer_infrared_tracer_mint_preserves_cap
+#print axioms spitzer_infrared_tracer_mint_conserves_supply_diff
+end LeanVerify
